@@ -11,29 +11,29 @@ class Chsl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Snesnopic/chisel/releases/download/v2.1.0/chsl-macos-arm64.tar.gz"
-      sha256 "772fda6fd751076e813a3b50ba679855f0fed72c253ee506b67476e9a24ecd38"
+      url "https://github.com/Snesnopic/chisel/releases/download/v2.2.0/chsl-macos-arm64.tar.gz"
+      sha256 "3a1a48e08b8a6089bdfc1c83b11909a2bf01cd741c10585fa9b78113bb425fce"
     end
     on_intel do
-      url "https://github.com/Snesnopic/chisel/releases/download/v2.1.0/chsl-macos-x64.tar.gz"
-      sha256 "e569ad07619f172f2d156633cc5697e44ab25022aa21788dae50afdd87ec5697"
+      url "https://github.com/Snesnopic/chisel/releases/download/v2.2.0/chsl-macos-x64.tar.gz"
+      sha256 "309d74c1867e406d9f0bdb38f2be39ecfa261012115c404417a871f87b8eaed4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Snesnopic/chisel/releases/download/v2.1.0/chsl-linux-x64-gcc.tar.gz"
-      sha256 "80b7558e3a2d256a45d98796f30c272d349ba2abfe60e0937501d5d8d62350f1"
+      url "https://github.com/Snesnopic/chisel/releases/download/v2.2.0/chsl-linux-x64-gcc.tar.gz"
+      sha256 "7b55e58206285adeeaf1c8ae2de11a0eb3f7b25aeb6c65fb09d4f64577f478be"
     end
     on_arm do
-      url "https://github.com/Snesnopic/chisel/releases/download/v2.1.0/chsl-linux-arm64.tar.gz"
-      sha256 "a0e32c490673825d20b548374204a408761abd14d49437ddfab4274e35ca0f9c"
+      url "https://github.com/Snesnopic/chisel/releases/download/v2.2.0/chsl-linux-arm64.tar.gz"
+      sha256 "7d772d241ee837a14574d4c73fc9983e9d2cfbafa2b962531b11a2cdfed84ca6"
     end
   end
 
   resource "man" do
-    url "https://raw.githubusercontent.com/Snesnopic/chisel/v2.1.0/chisel_cli/chsl.1"
-    sha256 "208229a0c0a90e8b1a9c932c80ca7dcb59a46ae68074a2dfc4101b2639551e37"
+    url "https://raw.githubusercontent.com/Snesnopic/chisel/v2.2.0/chisel_cli/chsl.1"
+    sha256 "4044537cf834ae603af643acdd8f3aae9f528e8e48a98dda7755cf6301ee6c8a"
   end
 
   def install
