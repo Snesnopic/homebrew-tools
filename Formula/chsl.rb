@@ -1,5 +1,5 @@
 class Chsl < Formula
-  desc "Lossless file optimizer, supporting 160+ types, multithreading and recursive optimization (files inside other files)"
+  desc "Lossless file optimizer, supporting 80+ formats, multithreading and recursive optimization (files inside other files)"
   homepage "https://github.com/Snesnopic/chisel"
   license "MIT"
 
@@ -11,29 +11,29 @@ class Chsl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Snesnopic/chisel/releases/download/v2.2.0/chsl-macos-arm64.tar.gz"
-      sha256 "3a1a48e08b8a6089bdfc1c83b11909a2bf01cd741c10585fa9b78113bb425fce"
+      url "https://github.com/Snesnopic/chisel/releases/download/v2.3.0/chsl-macos-arm64.tar.gz"
+      sha256 "c43b3727fa1c69c983a38fe5730e7f191374813a6214b2188b671bd2b9d20084"
     end
     on_intel do
-      url "https://github.com/Snesnopic/chisel/releases/download/v2.2.0/chsl-macos-x64.tar.gz"
-      sha256 "309d74c1867e406d9f0bdb38f2be39ecfa261012115c404417a871f87b8eaed4"
+      url "https://github.com/Snesnopic/chisel/releases/download/v2.3.0/chsl-macos-x64.tar.gz"
+      sha256 "2bf0b8ec9eef152b2fa887aae7ae1af750c3d13aaf469bb2083e1ba11b06bd49"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Snesnopic/chisel/releases/download/v2.2.0/chsl-linux-x64-gcc.tar.gz"
-      sha256 "7b55e58206285adeeaf1c8ae2de11a0eb3f7b25aeb6c65fb09d4f64577f478be"
+      url "https://github.com/Snesnopic/chisel/releases/download/v2.3.0/chsl-linux-x64-gcc.tar.gz"
+      sha256 "823e0a4e3ecbd49789abd18d52343761496afe52ef2e8bd9dfa0f97a96f0917e"
     end
     on_arm do
-      url "https://github.com/Snesnopic/chisel/releases/download/v2.2.0/chsl-linux-arm64.tar.gz"
-      sha256 "7d772d241ee837a14574d4c73fc9983e9d2cfbafa2b962531b11a2cdfed84ca6"
+      url "https://github.com/Snesnopic/chisel/releases/download/v2.3.0/chsl-linux-arm64.tar.gz"
+      sha256 "f4b0344dfe8e5e5d04a88d1dd4ea3dc1fad1b4dfea1423abd48f6894b0b19513"
     end
   end
 
   resource "man" do
-    url "https://raw.githubusercontent.com/Snesnopic/chisel/v2.2.0/chisel_cli/chsl.1"
-    sha256 "4044537cf834ae603af643acdd8f3aae9f528e8e48a98dda7755cf6301ee6c8a"
+    url "https://raw.githubusercontent.com/Snesnopic/chisel/v2.3.0/chisel_cli/chsl.1"
+    sha256 "096b3515ac93c3b867cf7590379e5e46d6148ca9f88dcd294a8c8bd5829d21e2"
   end
 
   def install
