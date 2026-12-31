@@ -1,8 +1,8 @@
 class Img2tga < Formula
   desc "Simple utility to convert images to TGA format"
   homepage "https://github.com/Snesnopic/img2tga"
-  url "https://github.com/Snesnopic/img2tga/archive/refs/tags/v1.1.1.tar.gz"
-  sha256 "9805e540cc9effa313c366bce319fcf1c4113e93f068e0639a45ba35e5f78e1a"
+  url "https://github.com/Snesnopic/img2tga/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "da03e88ef5a82ab132854e22bb3082c979c1ac98d4a9ec56aa4bbbf394bc75aa"
   license "MIT"
 
   depends_on "cmake" => :build
