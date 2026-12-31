@@ -1,8 +1,8 @@
 class Gftcpp < Formula
   desc "Tencent GFT image container packer/unpacker"
   homepage "https://github.com/Snesnopic/gftcpp"
-  url "https://github.com/Snesnopic/gftcpp/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "571db1e88fb43071e64d5ad8e164ad0aa3f05cfdc038343b5a212de55ecd961e"
+  url "https://github.com/Snesnopic/gftcpp/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "00d53ea090ead69058bccf538c011d60d6864203e73ea702cd1cde9c416daa50"
   license "MIT"
 
   depends_on "cmake" => :build
