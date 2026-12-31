@@ -2,7 +2,7 @@ class Mp3packercpp < Formula
   desc "C++ port of mp3packer for lossless MP3 optimization"
   homepage "https://github.com/Snesnopic/mp3packercpp"
   url "https://github.com/Snesnopic/mp3packercpp/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "aa3ecd128dbac11c41484b6b94a838b6177111a1622048a1c90d89496975ed8a"
+  sha256 "c8d593bb489f0ac8bcbc1d88fcecc0117763de17999e74ecaac23331512fdf2b"
   license "MIT"
 
   depends_on "cmake" => :build
