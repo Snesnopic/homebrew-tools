@@ -2,7 +2,7 @@ class Optigif < Formula
   desc "Losslessly optimize GIF files"
   homepage "https://github.com/Snesnopic/optigif"
   url "https://github.com/Snesnopic/optigif/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "34ed9b7484af182e3b72745a9fc3d28bbbfe9282e7a03a31053c71f0202751b0"
+  sha256 "f32955a5017adbd38cc25e21bf435589309e9c18cb7a18a5380bd64eef6c60d3"
   license "MIT"
 
   depends_on "cmake" => :build
