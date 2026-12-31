@@ -1,8 +1,8 @@
 class Rdbcpp < Formula
   desc "Tencent RDB archive packer/unpacker"
   homepage "https://github.com/Snesnopic/rdbcpp"
-  url "https://github.com/Snesnopic/rdbcpp/archive/refs/tags/v1.0.2.tar.gz"
-  sha256 "23810a3e8f5f78fd815b439e325da265a2ca2dd4db8b809e9ec26371cc8113a2"
+  url "https://github.com/Snesnopic/rdbcpp/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "638b3386b29b785e7942df24b93c5dff53c11234e1a10c241d9a07cb8e4f12f3"
   license "MIT"
 
   depends_on "cmake" => :build
