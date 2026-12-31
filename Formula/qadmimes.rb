@@ -1,8 +1,8 @@
 class Qadmimes < Formula
   desc "Simple utility to determine file types"
   homepage "https://github.com/Snesnopic/qadmimes"
-  url "https://github.com/Snesnopic/qadmimes/archive/refs/tags/v1.1.1.tar.gz"
-  sha256 "0a2cb5681010f9cdb06cad9191dca5ebe99e3c165d4fcce8acda8a80e289bc5e"
+  url "https://github.com/Snesnopic/qadmimes/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "51df51fb5efc4eff08074e9c2e5eab42f6af5bee19f622d7d686185d56680517"
   license "MIT"
 
   depends_on "cmake" => :build
