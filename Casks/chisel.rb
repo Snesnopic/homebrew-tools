@@ -1,6 +1,6 @@
 cask "chisel" do
-  version "1.2.0"
-  sha256 "d2406c7135fdcfa18bdf693d786b1c3d0a76fefb0af3c73ba796e9dac25ecec5"
+  version "1.3.0"
+  sha256 "390c14010dd71c8250933698385e5bc010720a69a857c5d241e6affebaab557a"
 
   url "https://github.com/Snesnopic/ChiselSwift/releases/download/v#{version}/Chisel-#{version}.zip"
   name "Chisel"
